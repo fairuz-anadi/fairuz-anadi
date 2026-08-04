@@ -21,7 +21,7 @@ Dijkstra with configurable mode-switch penalties over a 30-node graph of Dhaka.
 Detects congestion in real time and reroutes automatically.
 
 `Laravel` `PHP` `JavaScript` `Docker`
-🏆 **Champion**, IEEE WIE Day 2026 National Idea Presentation Competition · 🥉 4th place, AUST CSE Carnival Hackathon
+🏆 **Champion**, IEEE WIE Day 2026 National Idea Presentation Competition · 🎖️ 4th place, AUST CSE Carnival Hackathon
 
 ---
 
@@ -65,8 +65,10 @@ of three.
 
 ---
 
-### 🌙 [Shesh Prohor](https://shesh-prohor.vercel.app)
-2D browser game built under game-jam constraints.
+### 🌙 [Shesh Prohor](https://github.com/fairuz-anadi/SHESH-PROHOR) · [Play ↗](https://shesh-prohor.vercel.app)
+Top-down 2D browser game built under game-jam constraints. Players protect a family
+through one tense night in a small home, making decisions from uncertain hints on
+TV, radio, and phone.
 
 🥉 **3rd place**, AUST CSE Carnival Game Jam
 
@@ -105,7 +107,7 @@ of three.
 - 🏆 **Champion** — IEEE WIE Day 2026 National Idea Presentation Competition, Southeast University *(Goli Transit)*
 - 🎖️ **4th Place** — AUST CSE Carnival Hackathon *(Goli Transit)*
 - 🥉 **3rd Place** — AUST CSE Carnival Game Jam *(Shesh Prohor)*
-- 🥈 **2nd Runner-up** — Game Jam *(Final Kick)*
+- 🥉 **2nd Runner-up** — Game Jam *(Final Kick)*
 - 🎤 **Champion** — Confab Seminar, climate change presentation
 - 🏏 **Champion & Player of the Tournament** — AUST CSE Cricket Championship *(Team Captain)*
 - 🥋 **Bronze Medalist** — Korean Cup, Taekwondo Federation
