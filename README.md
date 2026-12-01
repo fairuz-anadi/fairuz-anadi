@@ -30,20 +30,29 @@ Captain.
 
 ---
 
-### ⚡ [GridWise](https://github.com/fairuz-anadi/gridWise) · [Live ↗](https://gridwise-hampton.onrender.com) &nbsp;+&nbsp; [FuelGuard](https://github.com/fairuz-anadi/bup_hampton)
+### ⚡ [GridWise](https://github.com/fairuz-anadi/gridWise) · [Live ↗](https://gridwise-hampton.onrender.com)
 > "Keep 40% battery overnight, no charging at peak." Most energy tools can't take that as input.
 
 GridWise can. An operator types constraints in plain English and a linear program
 turns them into an optimal 24-hour schedule for a campus microgrid of batteries,
-solar and grid imports. It took us to the final of BUP CSE Fest 2026.
+solar and grid imports. Our preliminary-round entry at BUP CSE Fest 2026, and the
+project that took us to the final.
 
-In the final we built **FuelGuard** on site: a decision-support backend for a fuel
-supply simulator, with retries and a circuit breaker on every call, idempotent
-allocation writes, a human approve/modify/reject step before anything is sent,
-Postgres that buffers through outages, and Prometheus + Grafana dashboards.
-
-`Python` `FastAPI` `SciPy / HiGHS` `PostgreSQL` `Docker` `Prometheus` `React 19` `TypeScript`
+`Python` `FastAPI` `SciPy / HiGHS` `Pydantic` `React 19` `TypeScript` `Docker`
 🏁 **Finalist**, BUP CSE Fest 2026 Software & AI Hackathon (top 50 of 450 teams)
+
+---
+
+### ⛽ [FuelGuard](https://github.com/fairuz-anadi/bup_hampton)
+> Built on site in the BUP CSE Fest 2026 final.
+
+A decision-support backend for fuel operations, run against the organisers' fuel
+supply simulator. Every call to the simulator has timeouts, retries and a circuit
+breaker; allocation writes are idempotent; a human approves, modifies or rejects
+each recommendation before anything is sent; Postgres buffers through outages; and
+Prometheus + Grafana dashboards show what the system is doing.
+
+`Python` `FastAPI` `PostgreSQL` `Docker` `Prometheus` `Grafana`
 
 ---
 
