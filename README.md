@@ -98,7 +98,7 @@ Nepali. The design was frozen before any results came in, the statistics are rea
 
 ---
 
-### 🎓 [CampusOS](https://github.com/fairuz-anadi/cse-carnival-hampton) · [Live ↗](https://campusos.vercel.app)
+### 🎓 [CampusOS](https://github.com/fairuz-anadi/cse-carnival-hampton)
 > Most "AI assistants" are a chat box sitting in front of an FAQ. This one actually books the room.
 
 CampusOS pairs a campus data dashboard with an agent that takes real actions
