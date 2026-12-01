@@ -15,7 +15,7 @@ contact with a deadline.
 
 ## 🚀 Featured Projects
 
-### 🚢 [The Promised Port](https://github.com/fairuz-anadi/hampton_gamejamplus) · [Play on itch.io ↗](https://hampton-08.itch.io/the-promised-port)
+### 🚢 [The Promised Port](https://github.com/fairuz-anadi/hampton_gamejamplus) · [Play on itch.io ↗](https://hampton-08.itch.io/the-promised-port) · [Pitch video ↗](https://youtu.be/gduOiyw1Uqs)
 > The Captain's voice is warm, the orders are simple, and something about this voyage is off.
 
 A co-op ship game for 1–3 players, made by a team of four for Game Jam+ 2026/27.
